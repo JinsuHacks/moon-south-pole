@@ -1,18 +1,19 @@
 # Submit to Hack Club Stardance
 
-## 1. Fix Hackatime (Cursor on Windows)
+## 1. Hackatime (already configured)
 
-Common issues:
+Your machine is set up with:
 
-| Problem | Fix |
-|--------|-----|
-| No hours showing | Install **WakaTime** extension in Cursor (not unofficial "Hackatime" extensions) |
-| Hours never appear | Run setup: https://hackatime.hackclub.com/my/wakatime_setup while logged in |
-| Project shows "Unknown" | This repo includes `.wakatime-project` and should be opened as a **git** folder |
-| Hours excluded | Your `~/.wakatime.cfg` has `exclude_unknown_project = true` — only named projects count |
-| Still stuck | Set `debug = true` in `~/.wakatime.cfg`, reload Cursor, check Output → WakaTime |
+- `~/.wakatime.cfg` → Hackatime API, `exclude_unknown_project = false`
+- `[projectmap]` → maps this folder to **moon-south-pole**
+- WakaTime extension in Cursor + `wakatime.apiUrl` in Cursor settings
+- `.wakatime-project` in this repo
 
-After fixing: edit a file in this project for 2+ minutes, then check https://hackatime.hackclub.com/
+**Reload Cursor** (`Ctrl+Shift+P` → “Developer: Reload Window”), then edit files here for 2+ minutes.
+
+Check: https://hackatime.hackclub.com/ — project should be **moon-south-pole**.
+
+Optional: open `moon-south-pole.code-workspace` in the parent folder for a clean workspace root.
 
 ## 2. Push to GitHub
 
