@@ -1,0 +1,87 @@
+/** Artemis III candidate regions (NASA, Oct 2024) — approximate centroids. */
+export const ARTEMIS_SITES = [
+  {
+    id: 'cabeus-b',
+    name: 'Peak near Cabeus B',
+    lat: -84.9,
+    lon: -35.5,
+    radiusKm: 18,
+    note: 'Near LCROSS impact; volatile-rich terrain',
+  },
+  {
+    id: 'haworth',
+    name: 'Haworth',
+    lat: -86.9,
+    lon: -4.0,
+    radiusKm: 22,
+    note: 'Rim of Haworth crater; PSR access',
+  },
+  {
+    id: 'malapert',
+    name: 'Malapert Massif',
+    lat: -86.83,
+    lon: 2.86,
+    radiusKm: 20,
+    note: 'Near-continuous sun on peak; Earth visibility',
+  },
+  {
+    id: 'mouton-plateau',
+    name: 'Mons Mouton Plateau',
+    lat: -83.2,
+    lon: -19.0,
+    radiusKm: 25,
+    note: 'Elevated plateau; diverse geology',
+  },
+  {
+    id: 'mouton',
+    name: 'Mons Mouton',
+    lat: -83.0,
+    lon: -18.0,
+    radiusKm: 22,
+    note: 'Candidate highland massif',
+  },
+  {
+    id: 'nobile-1',
+    name: 'Nobile Rim 1',
+    lat: -85.1,
+    lon: 54.0,
+    radiusKm: 20,
+    note: 'Nobile crater rim',
+  },
+  {
+    id: 'nobile-2',
+    name: 'Nobile Rim 2',
+    lat: -84.2,
+    lon: 60.7,
+    radiusKm: 18,
+    note: 'MCDM-optimal site (DM2) per GIS study',
+  },
+  {
+    id: 'de-gerlache-2',
+    name: 'de Gerlache Rim 2',
+    lat: -88.6,
+    lon: -87.8,
+    radiusKm: 20,
+    note: 'Near pole; Shackleton vicinity',
+  },
+  {
+    id: 'slater',
+    name: 'Slater Plain',
+    lat: -87.5,
+    lon: 120.0,
+    radiusKm: 24,
+    note: 'Plain terrain east of pole',
+  },
+];
+
+/** Major south-pole craters for terrain synthesis (LOLA profiles). */
+export const CRATERS = [
+  { name: 'Shackleton', lat: -89.9, lon: 0, depthM: 4200, rimM: 1200, radiusKm: 21 },
+  { name: 'de Gerlache', lat: -88.6, lon: -87.8, depthM: 2800, rimM: 800, radiusKm: 16 },
+  { name: 'Haworth', lat: -86.9, lon: -4.0, depthM: 3200, rimM: 900, radiusKm: 26 },
+  { name: 'Amundsen', lat: -84.4, lon: -82.0, depthM: 3800, rimM: 1000, radiusKm: 42 },
+  { name: 'Nobile', lat: -85.0, lon: 54.0, depthM: 2500, rimM: 700, radiusKm: 18 },
+  { name: 'Cabeus', lat: -84.9, lon: -35.5, depthM: 3600, rimM: 600, radiusKm: 24 },
+  { name: 'Sverdrup', lat: -88.4, lon: -153.0, depthM: 2000, rimM: 500, radiusKm: 14 },
+  { name: 'Wiechert J', lat: -87.0, lon: 45.0, depthM: 1800, rimM: 400, radiusKm: 12 },
+];

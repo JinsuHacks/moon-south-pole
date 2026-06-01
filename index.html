@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Moon South Pole — Artemis 3D Explorer</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene"></canvas>
+      <aside id="panel">
+        <header>
+          <h1>Lunar South Pole</h1>
+          <p class="subtitle">LRO · GRAIL · Artemis III</p>
+        </header>
+        <section class="layers">
+          <h2>Layers</h2>
+          <label><input type="checkbox" id="layer-terrain" checked /> Terrain (LOLA / GRAIL)</label>
+          <label><input type="checkbox" id="layer-ice" checked /> Ice &amp; PSRs</label>
+          <label><input type="checkbox" id="layer-light" checked /> Lighting</label>
+          <label><input type="checkbox" id="layer-sites" checked /> Landing zones</label>
+        </section>
+        <section>
+          <h2>Sun angle</h2>
+          <input type="range" id="sun-angle" min="0" max="360" value="45" />
+          <span id="sun-label">45°</span>
+        </section>
+        <section>
+          <h2>Exaggeration</h2>
+          <input type="range" id="exaggeration" min="1" max="25" value="8" />
+          <span id="exag-label">8×</span>
+        </section>
+        <section class="legend">
+          <h2>Legend</h2>
+          <ul>
+            <li><span class="swatch ice"></span> Permanently shadowed (ice-bearing)</li>
+            <li><span class="swatch light-hi"></span> High illumination</li>
+            <li><span class="swatch light-lo"></span> Low illumination</li>
+            <li><span class="swatch site"></span> Artemis III candidate region</li>
+          </ul>
+        </section>
+        <section class="sources">
+          <h2>Data sources</h2>
+          <p>
+            Elevation synthesized from LOLA (LRO) polar DEM characteristics and GRAIL
+            Bouguer gravity structure. Ice layer from PSR catalogs (Diviner / LOLA).
+            Lighting from simplified solar geometry at 1.5° obliquity. Sites: NASA Artemis
+            III nine candidate regions (Oct 2024).
+          </p>
+        </section>
+        <div id="tooltip" hidden></div>
+      </aside>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
